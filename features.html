@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<!-- You found the source. This drive has a spare partition: up up down down left right left right B A. Or press the buttons beside the icon. -->
+<html lang="en" data-page="sub">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Features: Expansion Bay</title>
+<meta name="description" content="Everything Expansion Bay does, by area.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#05071c">
+<link rel="icon" type="image/png" href="img/icon-128.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="site.css">
+<script>(function(){var r=document.documentElement,calm=false;try{calm=localStorage.getItem("ps2fx")==="calm"}catch(x){}if(calm)r.classList.add("calm");if(r.getAttribute("data-page")!=="home")return;var ok=false;try{var cn=navigator.connection;if(!calm&&!matchMedia("(prefers-reduced-motion: reduce)").matches&&innerWidth>=1000&&innerWidth/innerHeight>=1.2&&!(cn&&cn.saveData))ok=true}catch(x){}r.className=(ok?"tv":"flat")+(calm?" calm":"")})()</script>
+<script src="tv.js" defer></script>
+</head>
+<body>
+
+<div class="stage" aria-hidden="true"></div>
+<div class="crt" aria-hidden="true"><i class="glare"></i><i class="band"></i></div>
+<div class="poweron" aria-hidden="true"></div>
+
+<header class="mast">
+  <a class="brand" href="./"><img src="img/icon-128.png" width="32" height="32" alt="">Expansion Bay</a>
+  <nav class="menu" aria-label="Site">
+    <a href="./#how">How it works</a>
+    <a href="./#credits">Credits</a>
+    <a href="features.html" aria-current="page">Features</a>
+    <a href="screenshots.html">Screenshots</a>
+    <a href="./#download">Download</a>
+  </nav>
+</header>
+
+<main class="deck">
+  <section class="panel head">
+    <h1>Features</h1>
+    <p>Everything the app does, by area.</p>
+  </section>
+
+  <div class="ref panel">
+    <nav class="ref-nav" aria-label="Sections"><ul><li><a href="#drives" data-s="drives">Drives</a></li><li><a href="#install" data-s="install">Install</a></li><li><a href="#during" data-s="during">While installing</a></li><li><a href="#disc" data-s="disc">Install from Disc</a></li><li><a href="#library" data-s="library">Library</a></li><li><a href="#artwork" data-s="artwork">Artwork</a></li><li><a href="#settings-game" data-s="settings-game">Game settings</a></li><li><a href="#health" data-s="health">Library Health</a></li><li><a href="#mac" data-s="mac">Built for the Mac</a></li><li><a href="#tools" data-s="tools">Tools</a></li><li><a href="#prefs" data-s="prefs">Settings</a></li><li><a href="#keys" data-s="keys">Keyboard</a></li></ul></nav>
+    <div>
+      <label class="find"><span class="sr">Search features</span><input id="q" type="search" placeholder="Search features" autocomplete="off" enterkeyhint="search"></label>
+    <section id="drives">
+      <h2>Drives</h2>
+      <dl class="defs"><dt>Which drives</dt><dd>External physical disks only. Each shows its name, size and free space.</dd><dt>PS2 drives</dt><dd>Drives macOS cannot read, which is the normal state of an APA drive, are identified as such.</dd><dt>Plug and unplug</dt><dd>The list updates by itself. Optional notification when a drive is connected.</dd><dt>Load games</dt><dd>Reads every game partition on the drive, with one password prompt.</dd><dt>Startup</dt><dd>Reopens the last drive. Can load its games automatically.</dd><dt>Eject</dt><dd>Unmounts and ejects the drive so it can be unplugged safely. ⌘E.</dd><dt>Quit protection</dt><dd>Confirms before quitting while a job is running.</dd></dl>
+    </section>
+    <section id="install">
+      <h2>Install</h2>
+      <dl class="defs"><dt>From files</dt><dd>ISO, BIN/CUE, zip and 7z. Pick several at once.</dd><dt>From a folder</dt><dd>Scans the folder and the folders inside it. Skips hidden files and the .bin files that belong to a cue sheet.</dd><dt>Drag and drop</dt><dd>Drop files on the window, on the Dock icon, or use Open With from Finder.</dd><dt>BIN/CUE</dt><dd>Converted to an ISO from the first data track. Audio tracks are left out, as in an ISO.</dd><dt>Archives</dt><dd>Unpacked to a temporary folder that is removed afterwards. Checks the Mac has room to unpack.</dd><dt>Game ID</dt><dd>Read from the disc image itself, with no password. Files without a readable ID are flagged.</dd><dt id="checks">ISO check</dt><dd>Each ISO is looked inside before it is installed. A file that is cut short, isn’t a PS2 disc or is a raw CD image is flagged in red and starts unticked.</dd><dt>Queue</dt><dd>Each game has a checkbox and an editable name. Games already on the drive, or listed twice, are flagged and unticked. The total size is compared with the free space.</dd><dt>Names</dt><dd>Official titles from the PCSX2 game database (downloaded once, refreshed monthly), or file names tidied of tags like “(USA)” and “[!]”. Disc numbers are kept. Long names are shortened at a whole word.</dd></dl>
+    </section>
+    <section id="during">
+      <h2>While installing</h2>
+      <dl class="defs"><dt>One password</dt><dd>The whole queue installs with one prompt. A failure in one game doesn’t stop the rest.</dd><dt>Before writing</dt><dd>The partition table is backed up. Typing the drive’s ID to confirm can be required.</dd><dt>After writing</dt><dd>Each game is read back and compared with its ISO. Covers are fetched automatically.</dd><dt>Progress</dt><dd>Named phases (backup, write, verify), elapsed time, and a notice when a step produces no output for a while.</dd><dt>Stop</dt><dd>Every job can be stopped. A job that stays silent for longer than a limit you choose stops by itself.</dd><dt>Plain-language errors</dt><dd>If a game doesn’t install, the app says why: the drive is full, the game is already there, the ISO is damaged, macOS blocked access, and so on. The tool’s own output stays in the Activity Log under Details.</dd><dt>Finished</dt><dd>Result summary, with an optional notification and sound.</dd><dt>Activity Log</dt><dd>A record of what happened, with a Copy button. ⌥⌘L.</dd></dl>
+    </section>
+    <section id="disc">
+      <h2>Install from Disc</h2>
+      <dl class="defs"><dt>Finding the disc</dt><dd>Finds a disc in the Mac’s drive or a USB DVD drive by itself.</dd><dt>Reading</dt><dd>Reads the disc into an ISO the way Disk Utility does. No password needed.</dd><dt>PlayStation 1 discs</dt><dd>Recognised and refused, since only PS2 games can be installed.</dd><dt>Options</dt><dd>Eject the disc when it has been read. Keep a copy of the ISO in a folder you choose.</dd><dt>Then</dt><dd>The ISO goes into the normal install queue.</dd></dl>
+    </section>
+    <section id="library">
+      <h2>Library</h2>
+      <dl class="defs"><dt>List</dt><dd>Sortable columns for cover, favourite, name, game ID, region, type and size. Hide, show and reorder columns from the header menu. ⌘1.</dd><dt>Grid</dt><dd>A gallery of covers with a size slider. Select like in Finder with click, ⌘-click and ⇧-click. Arrow keys, ⌘A and Space work. ⌘2.</dd><dt>Cover Flow</dt><dd>Arrow keys, swipe, click a side cover or drag the slider. Reflections can be turned off. ⌘3.</dd><dt>Quick Look</dt><dd>Preview a cover with Space or a double-click.</dd><dt>Inspector</dt><dd>Cover, name, favourite star, Game Settings and Rename buttons, game ID, region, disc type, size, exact partition name, notes and artwork. With several games selected it offers Get Covers, Send Artwork and favourites.</dd><dt>Search</dt><dd>Names, game IDs and your notes. ⌘F.</dd><dt>Filter</dt><dd>Region (NTSC-U, PAL, NTSC-J, Other), disc (CD or DVD), and Show: all games, missing cover, favourites, with notes, largest 10, duplicates, regional versions.</dd><dt>Sort</dt><dd>By name, game ID or size (largest first). The title shows “x of y games” while filtering.</dd><dt>Favourites</dt><dd>Star any game. Kept on the Mac by game ID, so they follow a game to any drive.</dd><dt>Notes</dt><dd>Free text on any game, searchable.</dd><dt>Rename</dt><dd>Renames the game’s partition.</dd><dt>Delete</dt><dd>One or many games, with confirmation and one password prompt. Uses exact partition names, so a game is never confused with another.</dd><dt>Copy to another drive</dt><dd>Right-click games ▸ Copy to Another Drive, or drag them from the Name column (or the Grid) onto a drive in the sidebar. Games go straight from one drive to the other, so nothing is stored on your Mac. One password prompt, and a partition backup of the new drive first.</dd><dt>Export as ISO</dt><dd>One game, or several into a folder. Never overwrites an existing file. Reads only.</dd><dt>Verify</dt><dd>Compares a game on the drive with an ISO you choose. Nothing is written.</dd><dt>Copy Game ID</dt><dd>From the right-click menu.</dd><dt>Export the list</dt><dd>CSV that opens correctly in Numbers and Excel, or a single-file web page with covers.</dd></dl>
+    </section>
+    <section id="artwork">
+      <h2>Artwork</h2>
+      <dl class="defs"><dt>Covers</dt><dd>Downloaded from the ps2-covers collection, cached on the Mac, and prepared as 140×200 PNGs named the way OPL expects.</dd><dt>Automatic</dt><dd>Fetched after every install (can be turned off), or on demand with Download Missing Covers.</dd><dt>3D covers</dt><dd>Download the 3D cover and use it as the front cover.</dd><dt>Your own</dt><dd>Add or replace the front cover, back cover, disc, label, logo, background and two screenshots. Each is shrunk to the size OPL uses, never enlarged.</dd><dt>Import</dt><dd>A folder or zip of OPL artwork (named like SLUS_209.46_COV2.png) is matched to your installed games. Art you already have is left alone.</dd><dt>Send to the drive</dt><dd>One game or the whole library, into the artwork folder on the +OPL partition. Only that small partition is touched.</dd><dt>Cache</dt><dd>Shows its size, opens in Finder, and can be cleared.</dd></dl>
+    </section>
+    <section id="settings-game">
+      <h2>Game settings</h2>
+      <dl class="defs"><dt>Modes</dt><dd>Accurate Reads, Alternative Data Read, Unhook Syscalls, Skip Videos, Emulate DVD-DL, Disable IGR.</dd><dt>Transfer speed</dt><dd>MDMA 0 to 2 and UDMA 0 to 4. UDMA 4 is OPL’s default. Slower speeds can help a game that stutters or freezes while loading.</dd><dt>Saving</dt><dd>Written to the game’s configuration file on the +OPL partition and read back to confirm. The previous version is kept.</dd><dt>Memory cards</dt><dd>Give a game its own virtual memory card in either slot. Pick one you have, or create a new one in 8, 16, 32 or 64 MB.</dd><dt>Cheats</dt><dd>Add a cheat file (.cht) for a game, switch cheats on or off, and choose how OPL applies them.</dd><dt>Suggested settings</dt><dd>Settings other players use for the game, from two community lists. Looked up only when a game’s settings are opened.</dd><dt>Reset</dt><dd>Returns a game to OPL’s defaults.</dd><dt>Presets</dt><dd>Save the current choices under a name and apply them to any other game from the Presets menu. Delete presets there, or in Settings.</dd></dl>
+    </section>
+    <section id="health">
+      <h2>Library Health</h2>
+      <dl class="defs"><dt>Needs attention</dt><dd>Duplicate games. Discs that may be missing from a set. Unusually small games. Games that can’t be renamed or deleted. Damaged names. Names OPL may not display. A drive that is almost full. Games without a standard game ID. Missing covers.</dd><dt>Good to know</dt><dd>Regional versions of the same game. Names that differ from the official title. The biggest games. The library at a glance: games, size, regions and disc types.</dd><dt>Report</dt><dd>Read-only. Copy it to keep or share.</dd></dl>
+    </section>
+    <section id="mac">
+      <h2>Built for the Mac</h2>
+      <dl class="defs"><dt>Menu bar</dt><dd>A small icon shows what the app is doing. Click it for progress, the connected drives and quick actions, without opening the window. Can be turned off in Settings.</dd><dt>Dock icon</dt><dd>The Dock icon shows a progress bar and a badge while a job runs. Right-click it for the same quick actions.</dd><dt>Notifications</dt><dd>A notification and sound when a job finishes or a drive is connected. Both are optional.</dd><dt>Dark and light</dt><dd>Follows the system appearance, or pick one in Settings.</dd><dt>Remembered password</dt><dd>Your password is asked once, then remembered for 10 minutes to 1 hour, or not at all. It is forgotten when you quit.</dd></dl>
+    </section>
+    <section id="tools">
+      <h2>Tools</h2>
+      <dl class="defs"><dt>Drive Health and Speed</dt><dd>Shows what the Mac knows about the drive: connection, USB speed and its own health report. A read-speed test reads games from the start, middle and end of the drive and says in plain words whether it is fast enough for PS2 games.</dd><dt>+OPL Backups</dt><dd>Saves everything on the +OPL partition (settings, memory cards, cheats, covers, themes) to a folder on your Mac, and puts it back on any drive. Every file is checked after it is copied.</dd><dt>Prepare Drive</dt><dd>Sets up a blank drive for OPL: creates the +OPL partition, its folders, and puts Open PS2 Loader on it. Asks you to type the drive’s ID before anything is erased, and refuses a drive that macOS can already read.</dd><dt>Memory cards</dt><dd>See every virtual memory card on the drive. Create, import, export and delete cards. New cards are built to the PS2’s own format.</dd><dt>Check ISO Files</dt><dd>Compares ISO files with the Redump list of known-good dumps and tells you if a file is a perfect copy, has been changed, or isn’t listed. Also shown in the install list and the game’s inspector.</dd><dt>Partition backups</dt><dd>A backup of the drive’s partition table is saved before every install and delete. Browse them newest first, restore one, delete one, or show it in Finder. A backup is only offered back to the drive it came from. Restoring saves the current state first, so it can be undone.</dd><dt>OPL Files</dt><dd>Browse the +OPL partition. Copy files to and from the Mac, create folders, rename and delete. Folders must be empty to delete. Names with spaces are shown but can’t be changed.</dd><dt>Setup Check</dt><dd>Checks hdl_dump, pfsshell, Full Disk Access, a connected PS2 drive and the internet, with a fix button beside anything that isn’t ready.</dd><dt>Diagnostics</dt><dd>Copy version, system and tool status for support.</dd></dl>
+    </section>
+    <section id="prefs">
+      <h2>Settings</h2>
+      <dl class="defs"><dt>General</dt><dd>Appearance (system, light or dark). Default sort. Sizes in decimal or binary units. Reopen the last drive. Load games automatically. Notifications for finished installs and connected drives, with an optional sound. Show the app in the menu bar.</dd><dt>Library</dt><dd>Default view, inspector on or off, Grid cover size and captions, Cover Flow reflections, automatic covers, cover cache.</dd><dt>Install</dt><dd>Official titles. Tidy names. Check dumps against Redump, with its list downloaded once. Back up before every change. Verify installs. Require typing the drive ID. Keep a chosen amount of space free. Remember your password for a while, or ask every time. Stop a job that goes quiet for 15 minutes to 2 hours, or never.</dd><dt>Advanced</dt><dd>Choose your own hdl_dump or pfsshell, or use the built-in ones. Licences and source information. Full Disk Access shortcut. Setup Check. Copy Diagnostics. Reset Preferences.</dd></dl>
+    </section>
+    <section id="keys">
+      <h2>Keyboard</h2>
+      <dl class="defs"><dt>Drive</dt><dd>⌘R refresh drives. ⌘L load games. ⌘O install from file. ⇧⌘O from folder. ⇧⌘D from disc. ⌘E eject.</dd><dt>View</dt><dd>⌘1 List. ⌘2 Grid. ⌘3 Cover Flow. ⌘F search. ⌥⌘L activity log. ⌘, settings.</dd></dl>
+    </section>
+      <p id="none" hidden>Nothing matches that.</p>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="deck"><div class="panel cols">
+    <nav aria-label="Pages">
+      <a href="./">Overview</a>
+      <a href="screenshots.html">Screenshots</a>
+      <a href="./#credits">Credits</a>
+      <a href="./#download">Download</a>
+      <a href="https://ko-fi.com/oscillatororacle" target="_blank" rel="noopener">Donate</a>
+    </nav>
+    <div>
+      <p>Not affiliated with or endorsed by Sony Interactive Entertainment. PlayStation is a trademark of Sony Interactive Entertainment Inc. Mac and macOS are trademarks of Apple Inc.</p>
+    </div>
+  </div></div>
+</footer>
+
+<script>
+(function () {
+  var box = document.getElementById("q"), none = document.getElementById("none");
+  var sections = Array.prototype.slice.call(document.querySelectorAll(".ref section"));
+  box.addEventListener("input", function () {
+    var t = box.value.trim().toLowerCase(), any = false;
+    sections.forEach(function (sec) {
+      var hit = false, title = sec.querySelector("h2").textContent;
+      Array.prototype.forEach.call(sec.querySelectorAll("dt"), function (dt) {
+        var dd = dt.nextElementSibling;
+        var m = !t || (dt.textContent + " " + dd.textContent + " " + title).toLowerCase().indexOf(t) > -1;
+        dt.hidden = dd.hidden = !m; if (m) hit = true;
+      });
+      sec.hidden = !hit; if (hit) any = true;
+    });
+    none.hidden = any;
+  });
+  var links = Array.prototype.slice.call(document.querySelectorAll(".ref-nav a"));
+  var secs = links.map(function (a) { return document.getElementById(a.getAttribute("data-s")); });
+  function update() {
+    var cur = 0, y = window.innerHeight * 0.3;
+    secs.forEach(function (s, i) { if (!s.hidden && s.getBoundingClientRect().top <= y) cur = i; });
+    links.forEach(function (a, i) { a.classList.toggle("on", i === cur); });
+    var ul = links[cur].closest("ul");
+    if (ul.scrollWidth > ul.clientWidth) ul.scrollLeft = links[cur].offsetLeft - 16;
+  }
+  var q = false;
+  window.addEventListener("scroll", function () { if (q) return; q = true; requestAnimationFrame(function () { q = false; update(); }); }, { passive: true });
+  window.addEventListener("resize", update);
+  update();
+})();
+</script>
+</body>
+</html>

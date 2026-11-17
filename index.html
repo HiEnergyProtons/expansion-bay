@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<!-- You found the source. This drive has a spare partition: up up down down left right left right B A. Or press the buttons beside the icon. -->
+<html lang="en" data-page="home">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expansion Bay: PlayStation 2 hard drive management for macOS</title>
+<meta name="description" content="Native macOS application for APA-formatted PlayStation 2 hard drives, built on hdl_dump and pfsshell.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#05071c">
+<link rel="icon" type="image/png" href="img/icon-128.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="site.css">
+<script>(function(){var r=document.documentElement,calm=false;try{calm=localStorage.getItem("ps2fx")==="calm"}catch(x){}if(calm)r.classList.add("calm");if(r.getAttribute("data-page")!=="home")return;var ok=false;try{var cn=navigator.connection;if(!calm&&!matchMedia("(prefers-reduced-motion: reduce)").matches&&innerWidth>=1000&&innerWidth/innerHeight>=1.2&&!(cn&&cn.saveData))ok=true}catch(x){}r.className=(ok?"tv":"flat")+(calm?" calm":"")})()</script>
+<script src="tv.js" defer></script>
+</head>
+<body>
+
+<a class="skip" href="#start">Skip to content</a>
+<div class="stage" aria-hidden="true"></div>
+<div class="crt" aria-hidden="true"><i class="glare"></i><i class="band"></i></div>
+<div class="poweron" aria-hidden="true"></div>
+<header class="mast">
+  <a class="brand" href="./"><img src="img/icon-128.png" width="32" height="32" alt="">Expansion Bay</a>
+  <nav class="menu" aria-label="Site">
+    <a href="#how" data-s="how">How it works</a>
+    <a href="#credits" data-s="credits">Credits</a>
+    <a href="features.html">Features</a>
+    <a href="screenshots.html">Screenshots</a>
+    <a href="#download" data-s="download">Download</a>
+  </nav>
+</header>
+
+<main>
+
+  <div class="story">
+    <section class="open">
+      <div class="hero">
+        <div class="hero-text">
+          <h1>Manage a PlayStation&nbsp;2 hard drive from your Mac.</h1>
+          <p class="lede">A native macOS application for APA-formatted PlayStation&nbsp;2 hard drives. Install, verify, export and back up games for Open PS2 Loader without a Windows machine or the command line.</p>
+          <div class="actions">
+          <a class="btn" href="#download">Download for macOS</a>
+          <a href="features.html">Browse every feature</a>
+        </div>
+        </div>
+        <div class="icon-stage"><img class="hero-icon" src="img/icon-hero.webp" width="852" height="852" alt="The Expansion Bay app icon: a blue rounded square holding a disc with a drive arm."></div>
+      </div>
+      <span class="cue" aria-hidden="true"></span>
+    </section>
+  </div>
+
+  <div class="deck" id="start">
+
+    <section class="panel start">
+      <dl class="facts">
+      <div><dt>Requires</dt><dd>macOS 14 Sonoma or later</dd></div>
+      <div><dt>Runs on</dt><dd>Apple silicon and Intel</dd></div>
+      <div><dt>Built with</dt><dd>SwiftUI and AppKit</dd></div>
+      <div><dt>Tools</dt><dd>hdl_dump, pfsshell</dd></div>
+    </dl>
+
+      <figure class="shot">
+      <img src="img/grid.webp" width="2200" height="1140" alt="The Expansion Bay window in dark mode: a sidebar listing two drives and a grid of game covers.">
+      <figcaption>Grid view of a 2 TB drive.</figcaption>
+    </figure>
+    </section>
+
+    <section class="sec panel" id="what">
+    <h2>What it is</h2>
+    <div class="body">
+      <p>PS2 hard drives use APA partitions, which macOS can't mount. Expansion Bay is a native front end for <a href="https://github.com/ps2homebrew/hdl-dump">hdl_dump</a> and <a href="https://github.com/ps2homebrew/pfsshell">pfsshell</a>, so your drive stays compatible with OPL and every other PS2 tool.</p>
+      <p>For drives on a SATA or IDE to USB adapter, and images of discs you own.</p>
+    </div>
+  </section>
+
+    <section class="sec panel" id="mac">
+    <h2>Built for the Mac</h2>
+    <div class="body">
+      <dl class="defs cells">
+        <div><dt><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><rect width="18" height="18" x="3" y="3" rx="2" /><path d="M3 9h18" /><path d="M9 21V9" /></svg>Interface</dt><dd>SwiftUI and AppKit: list, grid and Cover Flow, Quick Look, real menus and shortcuts.</dd></div>
+        <div><dt><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 20v2" /><path d="M12 2v2" /><path d="M17 20v2" /><path d="M17 2v2" /><path d="M2 12h2" /><path d="M2 17h2" /><path d="M2 7h2" /><path d="M20 12h2" /><path d="M20 17h2" /><path d="M20 7h2" /><path d="M7 20v2" /><path d="M7 2v2" /><rect x="4" y="4" width="16" height="16" rx="2" /><rect x="8" y="8" width="8" height="8" rx="1" /></svg>Runtime</dt><dd>A universal binary. No Electron, no web view.</dd></div>
+        <div><dt><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><path d="M2 8h20" /><rect width="20" height="16" x="2" y="4" rx="2" /><path d="M6 16h12" /></svg>Menu bar and Dock</dt><dd>Job progress in the menu bar and on the Dock icon.</dd></div>
+        <div><dt><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><path d="M6 12c0-1.7.7-3.2 1.8-4.2" /><circle cx="12" cy="12" r="2" /><path d="M18 12c0 1.7-.7 3.2-1.8 4.2" /></svg>Files and discs</dt><dd>ISO, BIN/CUE, zip and 7z, or straight from a game disc.</dd></div>
+        <div><dt><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><path d="M8 3 4 7l4 4" /><path d="M4 7h16" /><path d="m16 21 4-4-4-4" /><path d="M20 17H4" /></svg>Between drives</dt><dd>Drag games from one drive to another, directly.</dd></div>
+        <div><dt><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><path d="M10.268 21a2 2 0 0 0 3.464 0" /><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /></svg>System integration</dt><dd>Notifications, light and dark appearance, a proper Settings window.</dd></div>
+        <div><dt><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="16" r="1" /><rect x="3" y="10" width="18" height="12" rx="2" /><path d="M7 10V7a5 5 0 0 1 10 0v3" /></svg>Privileges</dt><dd>Uses the standard macOS password prompt. Nothing is installed system-wide.</dd></div>
+      </dl>
+      <p class="more"><a href="features.html">More on the Features page</a></p>
+    </div>
+  </section>
+
+    <section class="sec panel" id="how">
+    <h2>How it works</h2>
+    <div class="body">
+      <p>Each action maps to a call to hdl_dump, pfsshell or a system tool.</p>
+
+      <table class="tbl">
+        <thead><tr><th scope="col">In the app</th><th scope="col">What runs</th></tr></thead>
+        <tbody>
+          <tr><td>Load games</td><td class="cmd">hdl_dump hdl_toc<span class="why">Followed by toc, for exact partition names.</span></td></tr>
+          <tr><td>Install</td><td class="cmd">hdl_dump inject_dvd<span class="why">inject_cd below 800 MB.</span></td></tr>
+          <tr><td>Verify against an ISO</td><td class="cmd">hdl_dump compare_iin</td></tr>
+          <tr><td>Export as ISO</td><td class="cmd">hdl_dump extract</td></tr>
+          <tr><td>Copy to another drive</td><td class="cmd">hdl_dump inject_dvd<span class="why">Source given as partition@/dev/rdiskN; data moves device to device.</span></td></tr>
+          <tr><td>Rename</td><td class="cmd">hdl_dump modify</td></tr>
+          <tr><td>Delete</td><td class="cmd">pfsshell rmpart<span class="why">The delete command is disabled in the bundled hdl_dump.</span></td></tr>
+          <tr><td>Partition backups</td><td class="cmd">hdl_dump backup_toc, restore_toc</td></tr>
+          <tr><td>Prepare Drive</td><td class="cmd">pfsshell initialize, mkpart +OPL, mount, mkdir, put<span class="why">Creates +OPL and installs Open PS2 Loader.</span></td></tr>
+          <tr><td>Settings, covers, memory cards, cheats</td><td class="cmd">pfsshell mount +OPL, put, get<span class="why">Files on the +OPL partition, read back after writing.</span></td></tr>
+          <tr><td>Drive Health and Speed</td><td class="cmd">diskutil info, system_profiler SPUSBDataType<span class="why">The speed test times hdl_dump extract on large games at different positions on the drive.</span></td></tr>
+        </tbody>
+      </table>
+
+      <pre><code><span class="c"># Install, as issued by the app</span>
+hdl_dump inject_dvd /dev/rdisk4 "Gran Turismo 4" /path/to/game.iso</code></pre>
+
+      <h3>Safeguards</h3>
+      <ul>
+        <li><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><circle cx="10" cy="7" r="1" /><circle cx="4" cy="20" r="1" /><path d="M4.7 19.3 19 5" /><path d="m21 3-3 1 2 2Z" /><path d="M9.26 7.68 5 12l2 5" /><path d="m10 14 5 2 3.5-3.5" /><path d="m18 12 1-1 1 1-1 1Z" /></svg>Lists external physical disks only.</li>
+        <li><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /><path d="M12 7v5l4 2" /></svg>Backs up the partition table before every write.</li>
+        <li><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="m9 15 2 2 4-4" /></svg>Checks every ISO before writing, and skips broken ones.</li>
+        <li><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><circle cx="18" cy="18" r="3" /><circle cx="6" cy="6" r="3" /><path d="M13 6h3a2 2 0 0 1 2 2v7" /><path d="M11 18H8a2 2 0 0 1-2-2V9" /></svg>Compares each installed game with its ISO.</li>
+        <li><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 20h-1a2 2 0 0 1-2-2 2 2 0 0 1-2 2H6" /><path d="M13 8h7a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-7" /><path d="M5 16H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1" /><path d="M6 4h1a2 2 0 0 1 2 2 2 2 0 0 1 2-2h1" /><path d="M9 6v12" /></svg>Deletes by exact partition name.</li>
+        <li><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><line x1="10" x2="14" y1="2" y2="2" /><line x1="12" x2="15" y1="14" y2="11" /><circle cx="12" cy="14" r="8" /></svg>Every job can be stopped.</li>
+        <li><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /><path d="M12 15h.01" /><path d="M12 7v4" /></svg>Errors in plain language. The raw output stays in the Activity Log.</li>
+      </ul>
+    </div>
+  </section>
+
+    <section class="sec panel" id="network">
+    <h2>Network and privacy</h2>
+    <div class="body">
+      <p>No account, analytics or crash reporting, and nothing on your drive is uploaded. The app connects only when you use a feature that needs it.</p>
+      <table class="tbl">
+        <thead><tr><th scope="col">For</th><th scope="col">Where it connects</th></tr></thead>
+        <tbody>
+          <tr><td>Official game titles</td><td class="cmd">raw.githubusercontent.com/PCSX2/pcsx2<span class="why">GameIndex.yaml, fetched once and refreshed monthly.</span></td></tr>
+          <tr><td>Cover art</td><td class="cmd">raw.githubusercontent.com/xlenore/ps2-covers<span class="why">One request per cover, keyed by game ID.</span></td></tr>
+          <tr><td>Suggested settings</td><td class="cmd">raw.githubusercontent.com/GDX-X and VTSTech<span class="why">On opening a game’s settings. Keyed by game ID.</span></td></tr>
+          <tr><td>Redump check</td><td class="cmd">redump.org/datfile/ps2<span class="why">Datfile, fetched once.</span></td></tr>
+          <tr><td>Prepare Drive</td><td class="cmd">github.com/ps2homebrew/Open-PS2-Loader<span class="why">Current OPL release.</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+    <section class="sec panel" id="credits">
+    <h2>Credits</h2>
+    <div class="body">
+      <p>The drive work is done by these projects. Credit belongs to their authors.</p>
+      <dl class="defs cells">
+        <div><dt><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 16h.01" /><path d="M2.212 11.577a2 2 0 0 0-.212.896V18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5.527a2 2 0 0 0-.212-.896L18.55 5.11A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z" /><path d="M21.946 12.013H2.054" /><path d="M6 16h.01" /></svg><a href="https://github.com/ps2homebrew/hdl-dump">hdl_dump</a></dt><dd>Installs, exports, verifies and backs up games. By Bobi B., maintained by ps2homebrew.
+          <span class="meta">GPL v2 or later, bundled unmodified (<span class="hash">32c296c</span>).</span></dd></div>
+
+        <div><dt><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><path d="m7 11 2-2-2-2" /><path d="M11 13h4" /><rect width="18" height="18" x="3" y="3" rx="2" ry="2" /></svg><a href="https://github.com/ps2homebrew/pfsshell">pfsshell</a></dt><dd>Reads and writes the +OPL partition, and removes games.
+          <span class="meta">GPL v2, libraries under AFL v2.0, bundled unmodified (<span class="hash">8c92467</span>).</span></dd></div>
+
+        <div><dt><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09" /><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z" /><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" /></svg><a href="https://github.com/ps2homebrew/Open-PS2-Loader">Open PS2 Loader</a></dt><dd>The launcher the drive is prepared for.
+          <span class="meta">AGPL v3.</span></dd></div>
+
+        <div><dt><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><ellipse cx="12" cy="5" rx="9" ry="3" /><path d="M3 5V19A9 3 0 0 0 21 19V5" /><path d="M3 12A9 3 0 0 0 21 12" /></svg><a href="https://github.com/PCSX2/pcsx2">PCSX2</a></dt><dd>Official titles and game IDs.
+          <span class="meta">GPL v3.</span></dd></div>
+
+        <div><dt><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /><path d="m16 9-5.5 5.5L8 12" /></svg><a href="https://redump.org">Redump</a></dt><dd>Verified dumps, for checking ISOs.</dd></div>
+
+        <div><dt><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><path d="m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16" /><path d="M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2" /><circle cx="13" cy="7" r="1" fill="currentColor" /><rect x="8" y="2" width="14" height="14" rx="2" /></svg><a href="https://github.com/xlenore/ps2-covers">ps2-covers</a></dt><dd>Cover art by xlenore.</dd></div>
+
+        <div><dt><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 5H3" /><path d="M12 19H3" /><path d="M14 3v4" /><path d="M16 17v4" /><path d="M21 12h-9" /><path d="M21 19h-5" /><path d="M21 5h-7" /><path d="M8 10v4" /><path d="M8 12H3" /></svg><a href="https://github.com/GDX-X/PS2-OPL-CFG-Compatibility-Database">GDX-X</a> and <a href="https://github.com/VTSTech/PS2-OPL-CFG">VTSTech</a></dt><dd>Suggested game settings.</dd></div>
+      </dl>
+      <p>Licences and versions are in Settings ▸ Advanced.</p>
+      <p>3D models by Tomek Suchodolski, rhcreations, MacDrawz, Timothy Ahene, Lexyc16, GaryP and Boris (JustBorisX). Details in <a href="CREDITS.txt">CREDITS.txt</a>.</p>
+    </div>
+  </section>
+
+    <section class="sec panel" id="download">
+    <h2>Download</h2>
+    <div class="body">
+      <div class="dl-main">
+      <p>macOS 14 or later. Apple silicon and Intel.</p>
+      <div class="actions">
+        <!-- Put the zip next to this file, or change the address. -->
+        <a class="btn" href="https://github.com/HiEnergyProtons/expansion-bay/releases/latest/download/ExpansionBay.zip" data-size="4.6 MB" data-sha256="93c78816c6af92f5003222d133d964cffc5d76e13a3788b0f0e8b903d7995439">Download ExpansionBay.zip</a>
+        <a class="donate" href="https://ko-fi.com/oscillatororacle" target="_blank" rel="noopener">Donate</a>
+      </div>
+      </div>
+      <div class="dl-setup">
+      <h3>Setup</h3>
+      <ol>
+        <li>Move the app to Applications.</li>
+        <li>Open it. macOS will say it can't verify the app, because it isn't notarized by Apple. Click Done, then go to System Settings ▸ Privacy &amp; Security, scroll down and click Open Anyway. You only need to do this once.</li>
+        <li>In System Settings ▸ Privacy &amp; Security ▸ Full Disk Access, add the app, plus hdl_dump and pfsshell from inside it (Contents/MacOS). Relaunch.</li>
+        <li>Connect the drive. If macOS calls it unreadable, choose Ignore, never Initialize.</li>
+        <li>Select the drive and click Load Games. Your password is asked once, then remembered while you work.</li>
+      </ol>
+      <h3>Notes</h3>
+      <p>It writes directly to the drive and asks for your password. Check the drive before installing or deleting, and keep backups. For games you own; no games or BIOS included.</p>
+      <p>After an update, turn Full Disk Access off and on again for the app, hdl_dump and pfsshell.</p>
+      <p>Tested on a MacBook Pro 14-inch (2023, M3) and an iMac 27-inch (2019, Intel Core i9), with macOS 15.8.1.</p>
+      </div>
+    </div>
+  </section>
+
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="deck"><div class="panel cols">
+    <nav aria-label="Pages">
+      <a href="features.html">Features</a>
+      <a href="screenshots.html">Screenshots</a>
+      <a href="#credits">Credits</a>
+      <a href="#download">Download</a>
+      <a href="https://ko-fi.com/oscillatororacle" target="_blank" rel="noopener">Donate</a>
+    </nav>
+    <div>
+      <p>Not affiliated with or endorsed by Sony Interactive Entertainment. PlayStation is a trademark of Sony Interactive Entertainment Inc. Mac and macOS are trademarks of Apple Inc.</p>
+    </div>
+  </div></div>
+</footer>
+
+</body>
+</html>

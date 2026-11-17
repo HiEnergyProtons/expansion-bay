@@ -1,0 +1,112 @@
+Credits for the pictures of the room
+
+The room on the overview page is a set of stills rendered offline in Blender. Most of the things in it are third-party 3D models.
+Every one of them is credited below, with its author, source, licence and what was changed for this site.
+Licence of the CC BY 4.0 models: https://creativecommons.org/licenses/by/4.0/
+(The author, licence and source of each model were read from the files themselves and match their Sketchfab pages.)
+
+PlayStation 2 console
+  "playstation2" by Boris (GitHub: JustBorisX/playstation2), MIT licence.
+  https://github.com/JustBorisX/playstation2
+  Used as published (PlayStation2compressed.glb) with these changes for rendering: internal parts removed from view, the front
+  plates given a dark charcoal base colour, the eject glyph's background made transparent, LED brightness reduced, and the logo
+  moved down onto the lid, and the blue plastic of the port inserts recoloured to near-black. Scaled to the real width of 301 mm.
+
+  MIT License
+
+  Copyright (c) 2026 Boris
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
+
+Television
+  "TV Sony Trinitron CRT" by Tomek Suchodolski (https://sketchfab.com/xid), CC BY 4.0.
+  https://sketchfab.com/3d-models/tv-sony-trinitron-crt-ea2a2fc5f8ed4deeaeca69c664f9e152
+  Changes: scaled to size and placed on the desk, the raised lettering on the front of the cabinet removed, and the glass
+  replaced with a material that shows the live screen picture and a soft reflection of the room.
+
+DualShock 2 controller
+  "PS2 Controller" by rhcreations (https://sketchfab.com/rhcreations), CC BY 4.0.
+  https://sketchfab.com/3d-models/ps2-controller-9b0db71448a14907a6235c79bdce786a
+  Changes: scaled to the real width of about 155 mm, the sticks and d-pad given a darker base colour, a satin finish applied
+  to the plastic, and a cable with strain relief added. The plug at the other end of the cable, and the cable itself, are made
+  for this site. The plug is modelled by eye after the real DualShock 2 connector (a flat block that slides into the port, a
+  fuller grip with fine ridges across it, then a short taper into the lead) and sized to the opening of the console's controller
+  port, measured on the model. A photograph of a real plug by Hayden Schiff on Wikimedia Commons (CC BY 4.0) was used as a visual
+  reference only; no geometry or texture was taken from it.
+
+Memory cards
+  Taken from "Playstation 2 (with memory cards + controllers)" by MacDrawz (https://sketchfab.com/MacDrawz), CC BY 4.0.
+  https://sketchfab.com/3d-models/playstation-2-with-memory-cards-controllers-501b56286b144eff89745e97cdc5d08c
+  Changes: only the two memory cards were used. They were cut out of the model, scaled and placed on the desk.
+
+Game cases
+  "DVD/PS2/Wii case" by MacDrawz (https://sketchfab.com/MacDrawz), CC BY 4.0.
+  https://sketchfab.com/3d-models/dvdps2wii-case-60c2e703f9764cd6885811452802b3aa
+  Changes: the case is copied into a pile of eight, each rotated slightly, and the printed paper of each (front, spine, back) is
+  replaced with original artwork made for this site. The PlayStation 2 logo band and the PlayStation lettering on the spine are as in the model.
+
+Music player
+  "iPod Classic" by Timothy Ahene (https://sketchfab.com/timothyahene), CC BY 4.0.
+  https://sketchfab.com/3d-models/ipod-classic-13dbe30b0e45408c8bfaddfe6a4e8786
+  Changes: scaled and placed on the desk, with the screen made slightly dimmer.
+
+Guitar controller
+  "Guitar Hero Guitar" by MacDrawz (https://sketchfab.com/MacDrawz), CC BY 4.0.
+  https://sketchfab.com/3d-models/guitar-hero-guitar-67f08c75965e4d7da799b709ebaffe82
+  Changes: scaled to about 78 cm and leaned against the wall behind the console, on the right. The artwork and the lettering on
+  its body are as in the model; they are the property of their owners and are shown here only as part of the decor of the room.
+
+EyeToy camera
+  "Eyetoy" by GaryP on 3D Warehouse (SketchUp model, last modified 27 March 2014), used under the 3D Warehouse Terms of Use
+  and General Model License. The model file is not included in the source bundle.
+  https://3dwarehouse.sketchup.com/model/5015735bea984b3eb5979f47ef604e7b/Eyetoy
+  Changes: converted from Collada to glTF (blender/eyetoy_convert.py), its materials replaced with new ones (black plastic,
+  silver top, glass lens, the blue and red lights), scaled to about 11 cm and placed on top of the television. The USB lead and
+  plug, plugged into the console's upper front USB port, were modelled for this site.
+
+Toy car
+  "Nissan Skyline R34 GT-R" by Lexyc16 (https://sketchfab.com/Lexyc16), CC BY 4.0.
+  https://sketchfab.com/3d-models/nissan-skyline-r34-gt-r-ff8fb2251dfa4bb9979e7022c5a6666c
+  Changes: scaled down to about 11 cm and placed on the desk.
+
+Cables
+  The controller lead, the AV lead and the power cord behind the console are made for this site.
+
+Posters, game covers and screen artwork
+  The three posters on the wall, the eight game covers and spines, and the picture on the television are original work made
+  for this site by Oscillator Oracle. The posters imitate the look of a 2000s games-magazine cover and the covers the look of
+  boxed games of the period, but they are not copies of any real magazine, game or character; the titles and brand names on them
+  are invented. Their lettering uses Anton, Oswald, Caveat and Inter (SIL Open Font Licence 1.1, via the Fontsource packages).
+
+Icons on the website
+  The white line icons are from Lucide (https://lucide.dev), ISC licence, copyright Lucide Icons and Contributors.
+  The SVG files and the licence text are in icons/ of the source bundle.
+
+Typefaces on the website (SIL Open Font Licence 1.1, embedded in site.css, no download at view time)
+  Inter         The Inter Project Authors (Rasmus Andersson)   https://github.com/rsms/inter
+  Commit Mono   The Commit Mono Project Authors (Eigil Nikolajsen)   https://github.com/eigilnikolajsen/commit-mono
+  Obtained as WOFF2 files from the Fontsource packages; the licence texts are in fonts/ of the source bundle.
+
+Trademarks
+  PlayStation, PlayStation 2, DualShock, EyeToy and the PS2 logo are trademarks of Sony Interactive Entertainment Inc., and Trinitron
+  and Sony are trademarks of Sony Group Corporation. The models of those products carry their printing, so those marks appear
+  in the pictures. iPod is a trademark of Apple Inc., Guitar Hero of Activision Publishing, Inc. and Nissan Skyline of Nissan Motor Co., Ltd. This project is
+  not affiliated with or endorsed by any of them. No Sony software, sounds or system artwork are used or imitated.
+
+Everything else in the room (desk, wall, lights, cables) was made for this site.
