@@ -475,9 +475,9 @@ html.calm .sec > h2, html.calm .panel.head::before, html.calm .panel.ref::before
   --mono: var(--sans);
   --bg: #04071a; --band: #070b25; --raise: #0a1030;
   --ink: #eef1ff; --ink-2: #b3bce2; --ink-3: #7681ae;
-  --accent: #8c9eff; --accent-rgb: 140, 158, 255; --accent-ink: #05081c;
-  --hair: rgba(140, 158, 255, 0.15); --hair-2: rgba(140, 158, 255, 0.3); --line: var(--hair);
-  --tri: #5be3a6; --cir: #ff6f7d; --crs: #7ea2ff; --sqr: #ff8fd6;
+--accent: #8c9eff; --accent-rgb: 140, 158, 255;
+--hair: rgba(106, 155, 255, 0.15); --hair-2: rgba(106, 155, 255, 0.3);
+--tri: #5be3a6; --cir: #ff6f7d; --crs: #7ea2ff; --sqr: #ff8fd6;
   --pad: 0px; --bar: 56px; --wrap: min(70rem, 100% - 2 * var(--gutter));
 }
 html { background: var(--bg); scrollbar-color: #26347a var(--bg); font-optical-sizing: auto; }
